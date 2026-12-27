@@ -6,6 +6,48 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta24",
+      "name": "1.2 Beta 24",
+      "date": "2026-12-27",
+      "order": 1002024,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Der Tank hält mehr aus und bekommt nicht mehr so schnell ein Loch.",
+        "Nach einem sehr schweren Aufprall kann der Tank brechen. Dann hilft kein Kaugummi, nur der Toni kann ihn schweißen.",
+        "Plaichinger, Jumper und Wirt haben Öffnungszeiten, sie stehen am Schild. Am Dienstag hat der Wirt Ruhetag.",
+        "Alle Bilder im Katalog zeigen die neuen Modelle.",
+        "Stimmen sind lauter und klarer und haben einen eigenen Regler in den Einstellungen.",
+        "Getragene Teile folgen beim Drehen der Maus und drehen sich um ihre Mitte. Mit R und Mausrad kippt man sie.",
+        "Zoomen mit Q, vorlehnen jetzt mit V.",
+        "Neue Töne beim Festziehen, je nach Werkzeug und wie streng es geht.",
+        "Schlitzschrauben an Motorgehäuse, Zündung und Vergaser schauen jetzt auch so aus.",
+        "Der Gendarmerie davonzufahren ist deutlich schwerer."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta24/AT-Moped-1.2-Beta24-Windows.atm",
+        "size": 333567456,
+        "unpacked": 543367480,
+        "sha256": "1833a40b0356cd717f59d5798dbe3f821b6264a4f454f342ec716e0471e9288c",
+        "lock": {
+          "salt": "3JxlqOymge0rNboeNhIXQg==",
+          "iterations": 2000000,
+          "key": "xf+JsR7pmxvpc6+rniBrjbIOTY8TV70h1umyREZj2cjsWyqVQFDc/ZGf/7+E3u8rJaGjh6vHn2qUMO+m"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta24/AT-Moped-1.2-Beta24-Mac.atm",
+        "size": 341787663,
+        "unpacked": 562002533,
+        "sha256": "11a4fc0940ec672e4203a2b3b2e5f18401ebc258987bebdf04a9e57e0bba254e",
+        "lock": {
+          "salt": "2LqG2o/RP8Cbu8T1N/ePyA==",
+          "iterations": 2000000,
+          "key": "zFrvvI5z703ss1YKKVhfVEHvcRTOVzIQ+Jtu74J1K8R7SrScPo1CIPuGj+l76/1fR1YaZGinfQg/NG7+"
+        }
+      }
+    },
+    {
       "id": "1.2-beta23",
       "name": "1.2 Beta 23",
       "date": "2026-12-27",
