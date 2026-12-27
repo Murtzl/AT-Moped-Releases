@@ -2,6 +2,31 @@
   "launcher": null,
   "versions": [
     {
+      "id": "1.2-beta22",
+      "name": "1.2 Beta 22",
+      "date": "2026-12-27",
+      "order": 1002022,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Kein weißer Fleck mehr um die Hand beim Trinken, Essen und Rauchen.",
+        "Keine langgezogenen Streifen mehr auf Straßen und Schotter.",
+        "Bei gesperrtem Bildschirm soll das Spiel nicht mehr stehen bleiben."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Windows.zip",
+        "size": 329494115,
+        "unpacked": 539034329,
+        "sha256": "a94afa46b6b894fcd7f0be9e264db3af474fe35baaa8b3dea44667d32fb6b2c3"
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Mac.zip",
+        "size": 337731615,
+        "unpacked": 557640192,
+        "sha256": "f8d0787e09b794524cef271aa989f9c6f850b646e79c3091c0d38edc76e8b9b7"
+      }
+    },
+    {
       "id": "1.2-beta21",
       "name": "1.2 Beta 21",
       "date": "2026-12-27",
