@@ -6,6 +6,40 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta23",
+      "name": "1.2 Beta 23",
+      "date": "2026-12-27",
+      "order": 1002023,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Ohne Auspuff klingt die Maxi jetzt rau und deutlich lauter und knallt beim Gaswegnehmen.",
+        "Ohne Auspuff fehlt vor allem unten Kraft: Das Anfahren dauert, der Prüfstand zeigt „Ohne Auspuff“."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta23/AT-Moped-1.2-Beta23-Windows.atm",
+        "size": 332952570,
+        "unpacked": 542573987,
+        "sha256": "2b2882bd6fd3509bd624f8aaa89acbf91882eaa553d62144c037f2a97e2cd745",
+        "lock": {
+          "salt": "sVFiZAm85CWCPuciRS4Acg==",
+          "iterations": 2000000,
+          "key": "uKXIGy4E/Ff4/+vMg1cnpt49O6bif4JkTTF023HhGO8Snqa4DftxyMBPwuUfvBoCBOCB0LdfdRcqCuI5"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta23/AT-Moped-1.2-Beta23-Mac.atm",
+        "size": 341240492,
+        "unpacked": 561241291,
+        "sha256": "ca65ede5ac27b36957a577cf276c8e578d24dd106777d2ef62862405bf9e866a",
+        "lock": {
+          "salt": "mqMK0TeaZP5GYS+P9vzciw==",
+          "iterations": 2000000,
+          "key": "M3ugu4Wqacau/jDErPm8fvG3MS4OXCR+zjHi7tjXEOnQA6VLYmMXs/bFEFzpJMQYSZAiKcRESUa1XqQP"
+        }
+      }
+    },
+    {
       "id": "1.2-beta22",
       "name": "1.2 Beta 22",
       "date": "2026-12-27",
