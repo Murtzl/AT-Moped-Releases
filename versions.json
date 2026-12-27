@@ -1,0 +1,30 @@
+{
+  "launcher": null,
+  "versions": [
+    {
+      "id": "1.2-beta21",
+      "name": "1.2 Beta 21",
+      "date": "2026-12-27",
+      "order": 1002021,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Das Spiel läuft flüssiger, auf allen Grafikstufen. Es braucht deutlich weniger Arbeitsspeicher und ist kleiner.",
+        "Keine Ruckler mehr gleich nach dem ersten Start, weniger Ruckler durch den Verkehr.",
+        "Neu in den Einstellungen: VSync. Ein ist Standard. Aus bringt mehr Bilder pro Sekunde, das Bild kann dann aber zerreißen."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Windows.zip",
+        "size": 319919029,
+        "unpacked": 515959820,
+        "sha256": "c42185ec1da085b90a6623a97b61b70dd3f595ada198f100559b71cc358c4aca"
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Mac.zip",
+        "size": 328263997,
+        "unpacked": 534556781,
+        "sha256": "bce577430f85fbe81b3dcc8e547f899de57ea4e014bed5b744b9e7b32eeed5d7"
+      }
+    }
+  ]
+}
