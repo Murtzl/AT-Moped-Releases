@@ -6,6 +6,48 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta25",
+      "name": "1.2 Beta 25",
+      "date": "2026-12-28",
+      "order": 1002025,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Nebenjobs sind richtige Arbeit: Holz hackst du Rundling für Rundling und schlichtest es, die Heufuhre bindest du nieder, die Zeitungen rechnest du ab. Geld gibt es am Schluss.",
+        "Beim Plaichinger füllst du im Katalog einen Warenkorb. Nach dem Zahlen holt er die Teile aus dem Lager, je mehr, desto länger.",
+        "Fast alles lässt sich am Gepäckträger festzurren.",
+        "Geschlossene Lokale sind versperrt.",
+        "Das Pickerl klebt vorne an der Gabel. Das Taferl gibt es erst, wenn du den Prüfbericht bestätigst.",
+        "Karte: Straßen sind besser zu sehen, die Maus ist frei, das Mausrad zoomt.",
+        "Straßenrennen: Der Gegner fährt zum Start voraus und wartet auf dich. Dazu Zuschauer, Zeit und Abstand.",
+        "Umgefallene Maxi: Du hebst sie sichtbar auf, das geht an jedem Teil. Am Hang rollt sie dabei nicht mehr davon.",
+        "Vier Stromkreise mit eigener Sicherung. Kaputte tauschst du von Hand, neue gibt es beim Plaichinger.",
+        "Haus und Garage sind genauer eingerichtet, die Türen im Haus gehen auf und zu."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta25/AT-Moped-1.2-Beta25-Windows.atm",
+        "size": 333454475,
+        "unpacked": 543308872,
+        "sha256": "a85c32b2921444e4a343bcdaca2c52160bc35fff7e4a4ad426b29eb1dc8bebce",
+        "lock": {
+          "salt": "VnEUPLnRaBUF9ANesuLaNw==",
+          "iterations": 2000000,
+          "key": "QrslcX/RfMVmwJ3qsEwx6IgkIweiI0IF9ibUdqSS/5nR++BdwfhlePY0keTAarKbFGDLHFk+aoXG+Doo"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta25/AT-Moped-1.2-Beta25-Mac.atm",
+        "size": 341827535,
+        "unpacked": 562106346,
+        "sha256": "cb99b9a2c9c71470729f2aea740bde91aa950806315e440bb504b6eb6725e15f",
+        "lock": {
+          "salt": "q1KtHCZlqiF9903KzjRbCA==",
+          "iterations": 2000000,
+          "key": "ubvWTi5YrnVCjKezuhKey15H8sj30eM+N/W5rXIrcmvLrtxT5SJg1hYkcE11Ay1iZettnu79VObDBP7p"
+        }
+      }
+    },
+    {
       "id": "1.2-beta24",
       "name": "1.2 Beta 24",
       "date": "2026-12-27",
