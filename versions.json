@@ -3,7 +3,8 @@
     "version": "1.1.0",
     "page": "https://github.com/Murtzl/AT-Moped-Releases/releases/tag/launcher-v1.1.0"
   },
-  "versions": [
+  "versions": [],
+  "locked": [
     {
       "id": "1.2-beta22",
       "name": "1.2 Beta 22",
@@ -17,20 +18,28 @@
         "Bei gesperrtem Bildschirm soll das Spiel nicht mehr stehen bleiben."
       ],
       "windows": {
-        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Windows.zip",
-        "size": 329494115,
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Windows.atm",
+        "size": 329499163,
         "unpacked": 539034329,
-        "sha256": "a94afa46b6b894fcd7f0be9e264db3af474fe35baaa8b3dea44667d32fb6b2c3"
+        "sha256": "6e9ba6db47d2fb3811996f8b816dca478deea1e44bf770c438f20f632a458b9c",
+        "lock": {
+          "salt": "M2jkIZTfMM3LhRYPjx/J9A==",
+          "iterations": 2000000,
+          "key": "hob1avnyVomA9OSNFujwqio1UGSz/kMlDPcy81bobVXV0IEIOKHSK8kZJfBsXk/hFQ8qwQV3xJqNHdkh"
+        }
       },
       "mac": {
-        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Mac.zip",
-        "size": 337731615,
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta22/AT-Moped-1.2-Beta22-Mac.atm",
+        "size": 337736791,
         "unpacked": 557640192,
-        "sha256": "f8d0787e09b794524cef271aa989f9c6f850b646e79c3091c0d38edc76e8b9b7"
+        "sha256": "2ab3ccd282e5b2a847c1883442493a70487c2d05a4d78d96953c39ca0c3d0dab",
+        "lock": {
+          "salt": "df6kGzZHLCiXZnEVfWV/9Q==",
+          "iterations": 2000000,
+          "key": "BuGvBdEEQD6dbP5Upb4WlXVtdh27t/57iY/q0i2oJZHYTSQhf1p++3vxwmMEIkUPZXQ3plt/67gZhmbt"
+        }
       }
-    }
-  ],
-  "locked": [
+    },
     {
       "id": "1.2-beta21",
       "name": "1.2 Beta 21",
