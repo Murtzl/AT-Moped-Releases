@@ -28,7 +28,9 @@
         "unpacked": 557640192,
         "sha256": "f8d0787e09b794524cef271aa989f9c6f850b646e79c3091c0d38edc76e8b9b7"
       }
-    },
+    }
+  ],
+  "locked": [
     {
       "id": "1.2-beta21",
       "name": "1.2 Beta 21",
@@ -42,16 +44,26 @@
         "Neu in den Einstellungen: VSync. Ein ist Standard. Aus bringt mehr Bilder pro Sekunde, das Bild kann dann aber zerreißen."
       ],
       "windows": {
-        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Windows.zip",
-        "size": 319919029,
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Windows.atm",
+        "size": 319923933,
         "unpacked": 515959820,
-        "sha256": "c42185ec1da085b90a6623a97b61b70dd3f595ada198f100559b71cc358c4aca"
+        "sha256": "830d64da5d889bb4b299612a1a565654d0c8e9654c5b624c81f4da44a1cbe85f",
+        "lock": {
+          "salt": "eTkNQLNr7DJvVMrgPEIsnA==",
+          "iterations": 2000000,
+          "key": "pvfR9+Tdvj+n+xTxtTS30VnHv/Bt/MXVX5p6+isjF1mJUSjKn/ECgq5dd0JjzNt+O6D2FbxFBNkeeJtB"
+        }
       },
       "mac": {
-        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Mac.zip",
-        "size": 328263997,
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta21/AT-Moped-1.2-Beta21-Mac.atm",
+        "size": 328269029,
         "unpacked": 534556781,
-        "sha256": "bce577430f85fbe81b3dcc8e547f899de57ea4e014bed5b744b9e7b32eeed5d7"
+        "sha256": "3f5c0465c9b2017ff8fe38461dabb7f196b10477f4d70aadf458998700e60bd6",
+        "lock": {
+          "salt": "GmggzrTLybgbKkmxdVRxqQ==",
+          "iterations": 2000000,
+          "key": "xpGli2R6UObON1ZpkAyO6Lg1RyHs4idpm0CLuR8LPECVAfC2fABdY/c7s5QW2q/JB14rFRt6hkTrnevL"
+        }
       }
     }
   ]
