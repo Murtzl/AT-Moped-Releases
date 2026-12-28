@@ -6,6 +6,42 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta27",
+      "name": "1.2 Beta 27",
+      "date": "2026-12-28",
+      "order": 1002027,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Schaust du hinunter, siehst du deinen eigenen Körper: Rumpf, Beine und Schuhe. Die Füße stehen auf dem Boden und am Moped auf den Pedalen.",
+        "Gehen und Laufen fühlen sich echter an, beim Landen federn die Knie. Du springst nicht mehr so hoch.",
+        "Neue Fahrphysik: Jedes Rad hat eigene Haftung, beim Bremsen taucht die Gabel ein. In der Kurve rutscht zuerst das Heck. Lässt du die Bremse los, fängst du sie oft noch ab.",
+        "Der Streifenwagen holt auch andere Fahrer an den Straßenrand. Solange er beschäftigt ist, hat er für dich keine Zeit."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta27/AT-Moped-1.2-Beta27-Windows.atm",
+        "size": 340480702,
+        "unpacked": 552089052,
+        "sha256": "0254d92f839d56ef6df489dcd20a132de2a0ba5275b81efb8dfc5ce549dd6ac5",
+        "lock": {
+          "salt": "uu9zTRA8/VWrijO4LqMlTg==",
+          "iterations": 2000000,
+          "key": "FoMPd8vhNfr0LPBaI4IbVI7eNXIlrvySYf1zL7njngzzScnoGXQhTca5h98fke+FQWSvnnTo7c2wkQOI"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta27/AT-Moped-1.2-Beta27-Mac.atm",
+        "size": 348788937,
+        "unpacked": 570810367,
+        "sha256": "0ea2802d646c531973f7f086d1a5ec376755ba9ef566af0aeb2d5fb6fd0faf14",
+        "lock": {
+          "salt": "GytEVyy08FD4lKI7LKxHgw==",
+          "iterations": 2000000,
+          "key": "gJYmfo/4o/9d46F9wkOu6FkP4mLpjYlirBDSyXAKrT8s5t5Vpc8U0Z/0nqLXaA6hFqbcvzaTbbIsUBy4"
+        }
+      }
+    },
+    {
       "id": "1.2-beta26",
       "name": "1.2 Beta 26",
       "date": "2026-12-28",
