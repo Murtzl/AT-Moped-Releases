@@ -6,6 +6,45 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta28",
+      "name": "1.2 Beta 28",
+      "date": "2026-12-28",
+      "order": 1002028,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Bevor du stürzt, schlingert die Maxi. Mit Bremse los, Gas weg und Lenken in die Rutschrichtung fängst du sie oft noch.",
+        "Schlaglöcher werfen dich nicht mehr zufällig ab. Es zählen Tempo, Schräglage und ob du bremst.",
+        "Lässt du die Bremse los, während das Heck quer steht, greift der Reifen plötzlich und wirft dich ab. Zuerst geradestellen.",
+        "Eine Mauer streifen kostet nur noch Tempo. Frontal fliegst du weiterhin.",
+        "Am steilen Querhang kippt sie im Stand um, wenn du nicht hangaufwärts lenkst.",
+        "Jeder Sturz läuft anders ab, danach steht kurz da, woran es lag. Auf Eis rutscht ihr weit.",
+        "Der eigene Körper aus Beta 27 ist wieder weg, ebenso das Wippen beim Gehen."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta28/AT-Moped-1.2-Beta28-Windows.atm",
+        "size": 340470465,
+        "unpacked": 552076963,
+        "sha256": "bf063404258f8af0d6c8c41f5649c42cd24b9ac6060bfd3b47c275b8ae20af28",
+        "lock": {
+          "salt": "Q9sxWt1BektWKjXwtlX0pQ==",
+          "iterations": 2000000,
+          "key": "DGcWyMzunHnFkGVztmq3gCLCcqM3E3tZCuMlb41v1u+Z/fGhS3vGEm6VSR5Rxeug3HK/bUu7LeGhH0qP"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta28/AT-Moped-1.2-Beta28-Mac.atm",
+        "size": 348754615,
+        "unpacked": 570774387,
+        "sha256": "a72bb23cae94bb61b4d2008c4427f98037a56a2b616f9ed5e4430ee0001c616d",
+        "lock": {
+          "salt": "Doxq6HDaElgmJwooTiiPoA==",
+          "iterations": 2000000,
+          "key": "Z6eeAmFyeGcWXKEWdrwgmS7lhpGw5mTxCs5Tl1trxAuV2m+SADeuZ0/8Ztu5Xix3BQuNlt0HPOvAMv+2"
+        }
+      }
+    },
+    {
       "id": "1.2-beta27",
       "name": "1.2 Beta 27",
       "date": "2026-12-28",
