@@ -6,6 +6,45 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta26",
+      "name": "1.2 Beta 26",
+      "date": "2026-12-28",
+      "order": 1002026,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Neue Teile kommen beim Plaichinger in der Schachtel, jedes in seiner eigenen. E halten packt aus, die leere Schachtel faltest du mit E zusammen.",
+        "Zylindersätze und Tuningpacks im Katalog, 10 % billiger als einzeln.",
+        "Schäden nach einem Sturz entstehen dort, wo es kracht: Gabel und Lenker ziehen zur Seite, ein Achter wackelt und bremst, Lampen bleiben dunkel, ein verbeulter Auspuff kostet Leistung.",
+        "Leicht verbogene Teile richtest du ausgebaut in der Werkstatt, schwer verbogene gehören getauscht.",
+        "Statt der Meldung „Reifen rutschen“ hörst du jetzt, wenn du gleich stürzt.",
+        "Die Gendarmerie steht nicht mehr jeden Tag. Kontrolliert sie gerade wen anderen, fährst du vorbei.",
+        "Das Telefonbuch zeigt wieder alle Nummern."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta26/AT-Moped-1.2-Beta26-Windows.atm",
+        "size": 340430338,
+        "unpacked": 552019675,
+        "sha256": "afebbcc81d3466d84f9e465d3c67d7d23cbd23e49513a4dd50f4578a15420b9d",
+        "lock": {
+          "salt": "p3dK551BCL1YfEw2+3zHnQ==",
+          "iterations": 2000000,
+          "key": "FDf1oTOmE4SkDuTlB2lYCpyafLq/QSCqHRojqeb/a3sW7cpulvvpKVv/t8HizkCdLGgxlFPgt03439ET"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta26/AT-Moped-1.2-Beta26-Mac.atm",
+        "size": 348737905,
+        "unpacked": 570766719,
+        "sha256": "66beb800fafd9e2b6156960a25673961b51e97a9c8470a782f67e880d23849a4",
+        "lock": {
+          "salt": "p8L9CboiniEqcYuzzTpa3w==",
+          "iterations": 2000000,
+          "key": "fAMWqm/IonuqRndFS8U5COHdmCIoiQmmJ4QeJDswaXyY5pibJxfFGaNQR/Fh4FM8Wcn0n4VVQoqbKSQz"
+        }
+      }
+    },
+    {
       "id": "1.2-beta25",
       "name": "1.2 Beta 25",
       "date": "2026-12-28",
