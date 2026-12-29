@@ -6,6 +6,43 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta31",
+      "name": "1.2 Beta 31",
+      "date": "2026-12-29",
+      "order": 1002031,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Christbäume liefern: Im Winter sucht der Alois wen mit Gepäckträger. Bei seiner Tafel am Waldrand (C auf der Karte) stehen jeden Tag drei Bestellungen, jede will einen anderen Baum.",
+        "Umgeschnitten wird im Wald. Schau, wohin der Baum hängt: Dorthin fällt er, auch auf dich.",
+        "Der Baum kommt quer auf den Gepäckträger und wird mit zwei Gurten festgezogen (E halten). Unterwegs werden sie locker, dann rutscht er.",
+        "Mit Baum fährt sich die Maxi elend: Sie lenkt träge, schwingt nach, zieht zur Seite und bremst schlechter. Wer damit wo hängen bleibt, liegt.",
+        "Lohn 80 bis 300 ATS, je nach Weg, Baum und Nadeln. Nach guten Lieferungen kommen weitere Wege, größere Bäume und Ratschengurte dazu."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta31/AT-Moped-1.2-Beta31-Windows.atm",
+        "size": 341789257,
+        "unpacked": 554031088,
+        "sha256": "a3c8aba947afeb39a5cff3a95f84be83eedf114cd42abe6086ec2f0ea3ece3ec",
+        "lock": {
+          "salt": "PFKFbqBXLIrXQ0udfGi3pQ==",
+          "iterations": 2000000,
+          "key": "9uDWpqoGHSsWPrbCW1czPYxFQVwh4+YUr1hCtHmarKSxP1qYQGzoywU5s5Q6sK0zvMjBoxDUbN9CIz44"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta31/AT-Moped-1.2-Beta31-Mac.atm",
+        "size": 350060669,
+        "unpacked": 572724633,
+        "sha256": "82d067cc3d3f90e4244221e281917ed200f7489d850fab0f5cc4724c1af7d52b",
+        "lock": {
+          "salt": "MBEfz5vOtG7m+VL+I/Mrbg==",
+          "iterations": 2000000,
+          "key": "QLD2Y/RZmg3+m4fu1IMn5LHJVjBrBE3lNG/aFFEROgY5d2pVxD2zsKdrU+0bb27wZvzOK7DvuE/+egIp"
+        }
+      }
+    },
+    {
       "id": "1.2-beta30",
       "name": "1.2 Beta 30",
       "date": "2026-12-29",
