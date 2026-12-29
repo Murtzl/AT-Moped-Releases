@@ -6,6 +6,43 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta29",
+      "name": "1.2 Beta 29",
+      "date": "2026-12-29",
+      "order": 1002029,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Wie viel im Tank ist, musst du schätzen: Deckel auf und hineinschauen, oder bei geschlossenem Deckel mit R rütteln und horchen.",
+        "Das Fahrtenbuch zeigt, wie weit du seit dem Tanken gefahren bist. Die Maxi braucht rund 2,2 Liter auf 100 km.",
+        "Wird der Sprit knapp, stottert der Motor. Mit R schaltest du beim Fahren auf Reserve.",
+        "Beim Tanken nimmst du den Zapfhahn in die Hand und hältst E. Zu lang gehalten geht der Tank über. Bezahlt wird beim Einhängen.",
+        "Bordwerkzeug beim Plaichinger, 95 ATS: 10er, 13er, Schraubenzieher und Kerzenschlüssel, dazu Platz für eine Ersatzkerze. Kommt unter den Sattel oder ins Sackerl."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta29/AT-Moped-1.2-Beta29-Windows.atm",
+        "size": 340479906,
+        "unpacked": 552093856,
+        "sha256": "bd2d04c88efdbfe5c76b5be6a62f053ddc911c35d7cc093dd5bbf73a1d7ef1f4",
+        "lock": {
+          "salt": "kc12KM7qJLSvV+/uJj+XvA==",
+          "iterations": 2000000,
+          "key": "FXMJYyJqLykqcgQxbdRVBFUItVvjBJJvmfmg3IX3qQglJ/N4U9ilZ+7ashszdDHLmrsaEvVw3kIMslAU"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta29/AT-Moped-1.2-Beta29-Mac.atm",
+        "size": 348796551,
+        "unpacked": 570818355,
+        "sha256": "1f62a592ee02fad10b3897fb862c73960134ae29e44ba14c73089b4829c46a31",
+        "lock": {
+          "salt": "BXJXhoOOwl+lCxAFvsr1Uw==",
+          "iterations": 2000000,
+          "key": "2SJ6l8MH8UsuRH3ejcjAc282ybhVEbQczmF4xP3qxhBF6LvByCuHt1eUf/J1a59ypMHzbLRKKgsgMOn4"
+        }
+      }
+    },
+    {
       "id": "1.2-beta28",
       "name": "1.2 Beta 28",
       "date": "2026-12-28",
