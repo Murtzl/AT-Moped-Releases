@@ -6,6 +6,43 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta32",
+      "name": "1.2 Beta 32",
+      "date": "2026-12-29",
+      "order": 1002032,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Verkabeln: Unter dem Tank sitzt ein Klemmbrett. Zündung, Kurzschlussknopf, Masse und Lichtkabel steckst du selbst an (E nimmt das Kabelende, E an der Klemme steckt an). Dazu Kerzenstecker und Rücklichtkabel.",
+        "Falsch gesteckt gibt es keinen Funken. Strom auf der Masse verschmort das Kabel, flicken mit Isolierband.",
+        "Beim Jumper liegt am Tresen ein Buch mit allem, was er verkauft und macht. Mausrad blättert, E bestellt.",
+        "Neue Reifen: Sport, Stollen und Weißwand, vorne und hinten einzeln. Sport klebt am Asphalt, Stollen halten auf Schotter und Wiese.",
+        "Alte Spielstände sind schon verkabelt."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta32/AT-Moped-1.2-Beta32-Windows.atm",
+        "size": 341832134,
+        "unpacked": 554148408,
+        "sha256": "734458acf60cd74ec4fc402916444e3b1c275997bf1bda9e7de35fdcbb856546",
+        "lock": {
+          "salt": "u2Zre4JBQuXsPbGbt+yRRg==",
+          "iterations": 2000000,
+          "key": "FQ8EMPYU6m3eeSBk+s86wUbQ5AcpNR3/kANYI2r6FUPyu6qDmmPM94J6+HJIqhTXKH8l16UcJn7/HUf8"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta32/AT-Moped-1.2-Beta32-Mac.atm",
+        "size": 350073277,
+        "unpacked": 572791800,
+        "sha256": "d66d952a6602a4143bf89854c0c760c6690a16cf02feb1fdba51a57eddbf22ee",
+        "lock": {
+          "salt": "HYeLcHcsVBCQZFeiJ0MRvw==",
+          "iterations": 2000000,
+          "key": "sxrN8SxetlQMYcadAm1iFlCtfHTzBbO17XeFjG/Wh5DIYnU5NeKn1vQPjrAuiTEowFmYGtowwwpQ2SWl"
+        }
+      }
+    },
+    {
       "id": "1.2-beta31",
       "name": "1.2 Beta 31",
       "date": "2026-12-29",
