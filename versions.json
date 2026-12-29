@@ -6,6 +6,55 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta30",
+      "name": "1.2 Beta 30",
+      "date": "2026-12-29",
+      "order": 1002030,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Trauntal-Bote: Jeden Tag liegt eine neue Zeitung am Küchentisch, eine zweite beim Wirt. Sie schreibt darüber, was du am Vortag angestellt hast, mit Foto. Dazu, was heute los ist und wie das Wetter wird.",
+        "Kleinanzeigen: Alle paar Tage verkauft jemand ein gebrauchtes Teil von daheim. Das Inserat steht eingerahmt in der Zeitung. Schau das Teil genau an, bevor du zahlst: Was du findest, macht es billiger. Um 15 ATS gibst du beim Zeitunglesen selbst ein Inserat auf, dann kommt am nächsten Tag ein Käufer nach Schart.",
+        "Pannenhilfe: An manchen Tagen steht jemand mit totem Moped am Straßenrand. Antreten, zuhören, den Fehler suchen, richten. Wem du geholfen hast, der bringt dir einmal Sprit, wenn du selber leer liegenbleibst.",
+        "Stockschießen: Neben dem Wirt in der Edt liegt eine Stockbahn. Mittwoch und Sonntag spielt der Hermann gegen dich, 20 ATS Einsatz, drei Kehren. Im Sommer auf Asphalt, im Winter auf Eis.",
+        "Kitze suchen: In der Früh wartet Bauer Alois auf der Wiese an der Straße nach Vorchdorf, bevor er mäht.",
+        "Im Winter braucht der Wirt in der Edt einen Christbaum.",
+        "B zeigt den Mittelfinger, Tab halten und B schimpft. Die Gendarmerie versteht dabei keinen Spaß.",
+        "Jausentheke beim Plaichinger, rechts im Nebenraum. Die Mitzi packt dir auch was ein.",
+        "Der Buchal fährt nach dem Fest mit Rausch heim. Geh ihm aus dem Weg.",
+        "Rehe grasen in Rudeln, schrecken auf und springen vor dir weg. Im Winter stehen sie auf den verschneiten Feldern.",
+        "Winter: Schnee ist draußen jetzt wirklich weiß, das Licht kühler.",
+        "Kolbenreiber: Hinterrad und Pedale stehen jetzt wirklich.",
+        "Die Gendarmerie winkt dich herbei. Fährst du ihr ins Auto, wird das teuer. Auf Brücken steht sie nicht mehr.",
+        "Karte, Telefon und Zettel sind besser zu lesen.",
+        "Zylindersätze und Tuningpacks: Beim Plaichinger wartest du nicht mehr so lang.",
+        "Weniger kurze Hänger, vor allem wenn ein Geräusch zum ersten Mal zu hören ist.",
+        "Zaunbretter werfen die Maxi nicht mehr in die Luft."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta30/AT-Moped-1.2-Beta30-Windows.atm",
+        "size": 341779433,
+        "unpacked": 554016641,
+        "sha256": "83cdebf6e349e57add78539513708d6c2f76eca2f90380d90e99387f6a9b1a59",
+        "lock": {
+          "salt": "eKT1PrNrKJdMjtffaHq0Hw==",
+          "iterations": 2000000,
+          "key": "pg4iOEjQqK/j/mz2bPhJeZVHBiXMCRAAL06mIAlL105tH1serjCGVHvLDBek8ujzXU4T78qdgt6MvZcb"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta30/AT-Moped-1.2-Beta30-Mac.atm",
+        "size": 350051474,
+        "unpacked": 572666850,
+        "sha256": "069e79e99a609ff95178f7c07006822cfabb47d19ce13d673bc3e589f9252e2c",
+        "lock": {
+          "salt": "Rt9Pm5TgY4r5c74BNZrPBA==",
+          "iterations": 2000000,
+          "key": "rN2luO2W91Dy/mq6t5HmJMmP7q8vjnjmyPDfKYqMv1JHjYQT0MKqRyxQM3Ex7iyrWalyejPlWZi1H9Bs"
+        }
+      }
+    },
+    {
       "id": "1.2-beta29",
       "name": "1.2 Beta 29",
       "date": "2026-12-29",
