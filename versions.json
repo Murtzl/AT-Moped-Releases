@@ -6,6 +6,48 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.3.0",
+      "name": "1.3.0",
+      "date": "2026-12-30",
+      "order": 1003000,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Trauntal-Pokal: eine Saison mit fünf Läufen gegen Sepp, Franz, Karli und Gustl. Sprint, Straßenrennen, Schönheitswertung, Bergwertung und ein Finale mit Massenstart.",
+        "Tabelle auf der Tafel beim Wirt, Bericht im Trauntal-Boten, Pokal fürs Regal. Wer hinter dir liegt, rüstet über Nacht auf.",
+        "Karli und Gustl fahren statt Rosi und Lisi.",
+        "Verschleiß hat jetzt Ursachen: Regen, Streusalz, Schotter, kalter Motor und altes Öl.",
+        "Die Kette will geschmiert werden (Kriechöl vom Werkstattwagen), das Getriebeöl altert und zeigt es an der Farbe.",
+        "Luftfilter abschraubbar: Original, Pilz oder keiner. Das ändert Leistung, Düse und wie viel Staub in den Motor kommt.",
+        "Kanäle fräsen und Kopf planen am ausgebauten Teil, neue Kolben und Zylinder wollen eingefahren werden.",
+        "Nasse Bremsen ziehen schlechter.",
+        "Die Versionen heißen ab jetzt 1.3.0, 1.3.1 und so weiter, Betas gibt es keine mehr.",
+        "Stände aus 1.2 laufen weiter."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.0/AT-Moped-1.3.0-Windows.atm",
+        "size": 345473862,
+        "unpacked": 555680220,
+        "sha256": "367ee56a1d64d7cb3feefc00e8987ea18ab2006a91b62de6c8ec8c64e9b7238f",
+        "lock": {
+          "salt": "iv/Vf2J3EMXe4hkgTztKrw==",
+          "iterations": 2000000,
+          "key": "8nWsiSytjZ8/BtllFZZpZNB9tfZAkCtbTehzYexOK6Ao1dfOPDBsJP+OjCdL2nKLrHzfrESjz8PDCR0A"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.0/AT-Moped-1.3.0-Mac.atm",
+        "size": 353594978,
+        "unpacked": 574255377,
+        "sha256": "f54e3cc3bc6a3231bf7ba8eb45fa27d32c7ed268761867ca47d33d9a3b49736b",
+        "lock": {
+          "salt": "tJsn2roXtT+T/3i1mWbv1Q==",
+          "iterations": 2000000,
+          "key": "ghfLJ+ilfKkD2ucyKuGNRbNkmWxkGk80pCCyyl9s7Fpy2qLKO/LUp0yIJ0KzVl7G70GCNS5uQK5YOgws"
+        }
+      }
+    },
+    {
       "id": "1.2-beta33",
       "name": "1.2 Beta 33",
       "date": "2026-12-30",
