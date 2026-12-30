@@ -6,6 +6,47 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.3.1",
+      "name": "1.3.1",
+      "date": "2026-12-30",
+      "order": 1003001,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Schottergrube (S auf der Karte): vier Mopedwracks zum Ausschlachten, alle zwei Tage ein neues. Viele Schrauben sind festgerostet.",
+        "Der Alteisen-Naz steht Dienstag und Freitag in der Grube und zahlt nach Gewicht.",
+        "Das Dorf hört mit: Ruhezeiten in der Nacht, zu Mittag und während der Messe. Erst geht Licht an, dann wird geschimpft, dann kommt die Anzeige mit der Post.",
+        "Hofhunde rennen lauten Mopeds nach. Die Dämmwolle im Auspuff brennt aus und lässt sich neu stopfen. Tab zeigt, wie laut die Maxi gerade ist.",
+        "Wer mit abgestelltem Motor zur Kontrolle rollt, wird meistens durchgewinkt.",
+        "Schnapsfahrten: Hansi schickt dich in der Nacht mit einer Kiste ohne Etikett zu den Hintertüren. Leise sein und der Streife ausweichen.",
+        "Selber brennen: Kupferkessel hinter der Garage, Feuer halten, Vorlauf wegschütten. Der Wirt kauft unter der Budel.",
+        "Frisieren im Auftrag: Die Burschen vom Treff stellen dir ihren Motor in die Garage. Zu mager bedüst, und der Kolben reibt.",
+        "Stände aus 1.3.0 und älter laufen weiter."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.1/AT-Moped-1.3.1-Windows.atm",
+        "size": 345613408,
+        "unpacked": 555929809,
+        "sha256": "999e4b2e1995f725278f54fdcfcb975fe37d8ff20b4166d459fb37fe24369323",
+        "lock": {
+          "salt": "jnereKYm5aUtjprC9kpW2g==",
+          "iterations": 2000000,
+          "key": "961ASS/dbFYffWbNjYbn66xLjfmvrxIm7uK6Zh3Lw6GMxIEDslp5cdmByW3rzyGXPWi6XCuY+PTVxAbk"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.1/AT-Moped-1.3.1-Mac.atm",
+        "size": 353699392,
+        "unpacked": 574468895,
+        "sha256": "45f874ed6470646b8050103428260b99903b8882fa8a1e009ca6fa4fd70ea0b0",
+        "lock": {
+          "salt": "Uf4tj16HmOsUqN6oi8M8GQ==",
+          "iterations": 2000000,
+          "key": "JoYwuF80q19YVjVC5fKuAmBZ36DLFWavLXXH7F0Lq7yK1Hsv3rt58gMIdkiydk8y5yzaj+0p7mgxpXKs"
+        }
+      }
+    },
+    {
       "id": "1.3.0",
       "name": "1.3.0",
       "date": "2026-12-30",
