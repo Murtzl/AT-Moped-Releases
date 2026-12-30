@@ -6,6 +6,46 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.2-beta33",
+      "name": "1.2 Beta 33",
+      "date": "2026-12-30",
+      "order": 1002033,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Vorchdorf ist überarbeitet: Die Bahnhofstraße führt jetzt als Hauptstraße bis zur Brauerei.",
+        "Außerhalb vom Ort gibt es Gärten, Höfe mit Obstwiesen, Strommasten, Lampen, Leitpflöcke, Ortstafeln und Wegweiser.",
+        "Bäume, Büsche und Hecken sehen aus wie echte und wiegen sich im Wind. Der Wald ist höher und dichter, der Theuerwanger Forst ist neu.",
+        "Auf den Feldern stehen Mais, Rüben und Erdäpfel, bei Tag arbeiten Traktoren.",
+        "An den Häusern raucht es aus Kaminen, hängt Wäsche, stehen Fahrräder und laufen Rasensprenger.",
+        "Zu hören sind Blätterrauschen, Kirchenglocke, Rasenmäher und Radio aus dem Fenster.",
+        "Was erst nach 1990 gebaut wurde, ist weg, vor allem das Gewerbegebiet im Norden.",
+        "Friedhof mit gelber Mauer, Wasser und Brücken sind ausgebessert."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta33/AT-Moped-1.2-Beta33-Windows.atm",
+        "size": 345431422,
+        "unpacked": 555644645,
+        "sha256": "73fef4f91d8ea5b8b1e786f5ae89d1f14a3086befcdba6ec9eb6efa27a2339fb",
+        "lock": {
+          "salt": "rCJfdnWwu7sk4ehTkzc7BQ==",
+          "iterations": 2000000,
+          "key": "EQiquBsCzbFjZVz5yCO1QWNBhvQKAKticwIn706XPuSz/WsRJS9x0ozLs63d5kpSg3l87kt/ZJkwKdxL"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.2-beta33/AT-Moped-1.2-Beta33-Mac.atm",
+        "size": 353552094,
+        "unpacked": 574177363,
+        "sha256": "ad35492384383c376bca8987deffa85049f890e84e4af187c8ba2397b681ab5d",
+        "lock": {
+          "salt": "F6c5rvfK5xy1gqx0NABNJA==",
+          "iterations": 2000000,
+          "key": "IqUE2remQxsMkFa4FPugguzfGgoJUlPmr6/heyJQeChb9oHM5uzz2Ce1kYoVYvO9QbrSCXqQSFxM4DkD"
+        }
+      }
+    },
+    {
       "id": "1.2-beta32",
       "name": "1.2 Beta 32",
       "date": "2026-12-29",
