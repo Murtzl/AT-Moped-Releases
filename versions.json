@@ -6,6 +6,49 @@
   "versions": [],
   "locked": [
     {
+      "id": "1.3.2",
+      "name": "1.3.2",
+      "date": "2026-12-31",
+      "order": 1003002,
+      "saveVersion": 5,
+      "vsync": true,
+      "notes": [
+        "Die Mopedgruppe hat eine eigene Geschichte: „Die Söhne von 1971“, sieben Kapitel mit Sepp, Franz, Karli und Gustl. Warum ist die Nummer 27 damals kurz vor dem Ziel stehen geblieben? Der Abspann kommt jetzt am Schluss vom siebten Kapitel.",
+        "Rennheft (N): was jetzt zu tun ist, wer die Leute sind und was über 1971 bekannt ist. Die Karte zeigt mit 27, wo es weitergeht. „Wia war des nomoi?“ erklärt alles noch einmal, und wer lang nicht weiterkommt, den ruft Sepp an.",
+        "Die vier leben jetzt am Treff: Sie kommen und fahren einzeln, schrauben, rauchen, sitzen unter der Laube, reden miteinander und schauen sich deine Maxi an. Die Zeiten stehen auf der Tafel und auf der Karte, Dienstag ist Ruhetag.",
+        "Ausfahrten zu fünft zur Fuzzy, zum Feuerwehrfest, zum Fischplatz und in die Schottergrube. Bleibt einer liegen, kannst du helfen oder vorbeifahren. Beides merken sie sich.",
+        "Ferdls Werkstatt gegenüber vom Wirt: Treffpunkt bei Regen und im Winter, mit Ofen, Werkbank und Andenken an der Wand.",
+        "Sepp, Franz und Gustl haben jeder eine eigene Sorge. Wem du hilfst, der hilft dir: Karli borgt sein Werkzeug, und nach einer Panne holt dich einer gratis heim.",
+        "Lager vom Naz in der Schottergrube: Bei Tag kaufst du dort bessere Gebrauchtteile, in der Nacht kannst du das Schloss aufreißen. Licht, Lärm und Zeit erhöhen das Risiko. Dann kommt der Naz oder die Gendarmerie mit der Taschenlampe, und wer erwischt wird, zahlt und hat Hausverbot.",
+        "Der Gendarm geht zum Anhalten mit der Kelle auf die Straße, winkt dich an den Rand und kommt zu dir. Der Verkehr wartet. Fährst du auf ihn zu, springt er weg.",
+        "Bei der Kontrolle geht er außen um die Maxi herum und nicht mehr durch sie durch.",
+        "Alle Leute sind neu geformt: Gesichter, Hände, Haare und Gewand mit Falten. Der Gendarm trägt eine richtige Uniform.",
+        "Der Bergpreis geht wie bisher jederzeit. Wer die Geschichte schon durch hat, spielt die neuen Kapitel einfach nach. Stände aus 1.3.1 und älter laufen weiter."
+      ],
+      "windows": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.2/AT-Moped-1.3.2-Windows.atm",
+        "size": 345757965,
+        "unpacked": 556353303,
+        "sha256": "1d38e6f0c04b3780d523a87989cd8895fb8b7558d8806f3bf7cfcd1b57084658",
+        "lock": {
+          "salt": "2ZlH7FT1qJKZooAhw0d+uw==",
+          "iterations": 2000000,
+          "key": "NaEvbkMsFhch+lFDCB428mhZ071RIHMDtfV/pg5nsEEBuV8M4YLxxPSrMnk9gpQVnWfpGCerNDv2Irx0"
+        }
+      },
+      "mac": {
+        "url": "https://github.com/Murtzl/AT-Moped-Releases/releases/download/v1.3.2/AT-Moped-1.3.2-Mac.atm",
+        "size": 353876274,
+        "unpacked": 574910641,
+        "sha256": "af8d142667208af5e24dc827637643bcb9f0edb922649666fc204edf786f18e3",
+        "lock": {
+          "salt": "aCkKrcQNcmx8dYOwFpPrCQ==",
+          "iterations": 2000000,
+          "key": "NaCYVZ9FIujXm4Ns3hd/90wOvlNI2zfuLj+sovriaa/yK0TG03lO2YFKr2aohkSvoKORMqzz7UwkohXT"
+        }
+      }
+    },
+    {
       "id": "1.3.1",
       "name": "1.3.1",
       "date": "2026-12-30",
